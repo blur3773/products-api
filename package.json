@@ -1,0 +1,16 @@
+{
+  "name": "products-api",
+  "version": "1.0.0",
+  "description": "API для управления товарами (CRUD) на Express.js",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "keywords": ["express", "api", "crud", "products"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
